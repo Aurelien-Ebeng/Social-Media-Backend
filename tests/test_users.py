@@ -36,3 +36,10 @@ def client():
     Base.metadata.create_all(bind=engine)
     yield TestClient(app)
     Base.metadata.drop_all(bind=engine)
+
+
+def test_root(client):
+    res = client.get("/")
+    print(res.json().get("message"))
+    assert res.json().get("message") == "Hello World!"
+    assert res.status_code == 200
