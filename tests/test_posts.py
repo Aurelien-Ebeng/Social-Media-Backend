@@ -1,4 +1,5 @@
 from app import schemas
+import pytest
 
 
 def test_get_all_posts(authorized_client, test_posts):
@@ -30,3 +31,25 @@ def test_get_one_post(authorized_client, test_posts):
     assert post.post.id == test_posts[0].id
     assert post.post.content == test_posts[0].content
     assert post.post.title == test_posts[0].title
+
+
+@pytest.mark.parametrize(
+    "title, content, published",
+    [
+        ("awesome new title", "awesome new content", True),
+        ("favorite pizza", "i love pepperoni", False),
+    ],
+)
+def test_create_post(
+    authorized_client, test_user, test_posts, title, content, published
+):
+    res = authorized_client.post(
+        "/posts/", json={"title": title, "content": content, "published": published}
+    )
+
+    created_post = schemas.PostResponse(**res.json())
+    assert res.status_code == 201
+    assert created_post.title == title
+    assert created_post.content == content
+    assert created_post.published == published
+    assert created_post.owner_id == test_user["id"]
