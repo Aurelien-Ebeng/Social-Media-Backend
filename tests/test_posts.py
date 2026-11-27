@@ -115,3 +115,8 @@ def test_update_other_user_post(authorized_client, test_user, test_posts):
     }
     res = authorized_client.put(f"/posts/{test_posts[3].id}", json=data)
     assert res.status_code == 403
+
+
+def test_unauthorized_update_post(client, test_posts):
+    res = client.put(f"/posts/{test_posts[0].id}")
+    assert res.status_code == 401
