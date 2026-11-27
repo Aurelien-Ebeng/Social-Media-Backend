@@ -76,3 +76,8 @@ def test_unauthorized_user_create_post(client, test_posts):
 def test_unauthorized_user_delete_post(client, test_posts):
     res = client.delete(f"/posts/{test_posts[0].id}")
     assert res.status_code == 401
+
+
+def test_delete_post_success(authorized_client, test_posts):
+    res = authorized_client.delete(f"/posts/{test_posts[0].id}")
+    assert res.status_code == 204
