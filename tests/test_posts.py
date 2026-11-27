@@ -1,3 +1,6 @@
+from app import schemas
+
+
 def test_get_all_posts(authorized_client, test_posts):
     res = authorized_client.get("/posts")
     assert len(res.json()) == len(test_posts)
@@ -13,6 +16,17 @@ def test_unauthorized_user_get_one_post(client, test_posts):
     res = client.get(f"/posts/{test_posts[0].id}")
     assert res.status_code == 401
 
+
 def test_get_one_post_not_exist(authorized_client, test_posts):
     res = authorized_client.get("/post/8979")
     assert res.status_code == 404
+
+
+def test_get_one_post(authorized_client, test_posts):
+    res = authorized_client.get(f"/posts/{test_posts[0].id}")
+    print(res.json())
+    post = schemas.PostOut(**res.json())
+    assert res.status_code == 200
+    assert post.post.id == test_posts[0].id
+    assert post.post.content == test_posts[0].content
+    assert post.post.title == test_posts[0].title
