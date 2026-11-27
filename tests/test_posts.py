@@ -81,3 +81,8 @@ def test_unauthorized_user_delete_post(client, test_posts):
 def test_delete_post_success(authorized_client, test_posts):
     res = authorized_client.delete(f"/posts/{test_posts[0].id}")
     assert res.status_code == 204
+
+
+def test_delete_post_non_exist(authorized_client,test_posts):
+    res = authorized_client.delete("/posts/465667")
+    assert res.status_code == 404
