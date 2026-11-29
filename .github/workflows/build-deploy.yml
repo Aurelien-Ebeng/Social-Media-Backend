@@ -1,0 +1,19 @@
+name: Build and Deploy Code
+
+# This workflow will be triggered on every push or pull request to the main branch
+# The on section specifies when the workflow should be triggered
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  job1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: pulling git repo
+        uses: actions/checkout@v7
+      - name: say hi to aurelien
+        run: echo "hello Aurelien"
