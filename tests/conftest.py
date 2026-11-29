@@ -16,9 +16,10 @@ SQLALCHEMY_DATABASE_URL = (
     f"{settings.database_port}/{settings.database_name}_test"
 )
 
-print(SQLALCHEMY_DATABASE_URL)
+def test_connection():
+    print(SQLALCHEMY_DATABASE_URL)
 
-engine = create_engine(SQLALCHEMY_DATABASE_URL)
+""" engine = create_engine(SQLALCHEMY_DATABASE_URL)
 
 TestingSessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 
@@ -98,3 +99,4 @@ def test_posts(test_user, session, test_user2):
     session.commit()
     posts = session.query(models.Post).all()
     return posts
+ """

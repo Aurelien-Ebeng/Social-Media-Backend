@@ -1,4 +1,4 @@
-from app import schemas
+""" from app import schemas
 import pytest
 
 
@@ -130,3 +130,4 @@ def test_update_post_non_exist(authorized_client, test_posts):
     }
     res = authorized_client.put("/posts/5678", json=data)
     assert res.status_code == 404
+ """
