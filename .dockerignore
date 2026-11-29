@@ -1,0 +1,24 @@
+# Python cache files
+__pycache__/
+**/__pycache__/
+
+# Virtual environments
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Testing and coverage
+.pytest_cache/
+
+# Git
+.git/
+.gitignore
+
+# Docker files not needed in the image
+docker-compose-dev.yml
+docker-compose-prod.yml
+.dockerignore
+Dockerfile
