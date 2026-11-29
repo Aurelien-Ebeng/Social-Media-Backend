@@ -27,3 +27,8 @@ def test_delete_vote(authorized_client, test_posts, test_votes):
 def test_delete_vote_non_exist(authorized_client, test_posts):
     res = authorized_client.post(f"/vote/",json={"post_id":test_posts[1].id, "dir":0})
     assert res.status_code == 404
+
+
+def test_vote_post_non_exist(authorized_client, test_posts):
+    res = authorized_client.post(f"/vote/",json={"post_id":6789, "dir":1})
+    assert res.status_code == 404
