@@ -2,19 +2,40 @@
 
 I followed [FreeCodeCamp's Python API Development Comprehensive Course](https://www.youtube.com/watch?v=0sOvCWFmrtA) presented by [Sanjeev Thiyagarajan](https://www.linkedin.com/in/sanjeev-thiyagarajan-690001163/) for this project.
 
-I was coding with him. I would pause the video and type the code on my editor. 
-I ran my code when he ran his.
+## Strategies to learn the technologies and understand the codebase
 
-It reached a point where I would write tests first, made sure they were successful, then check if his implementation matched mine.
+### I coded with Sanjeev
+
+I started a new project on my machine. When he coded a function, I would pause the video, type it, reread it and make sure I understand how it connects with the rest of the codebase.
+
+### I gave myself exercises.
+
+For example, I would first write tests for votes, made sure they were successful, then check if his implementation matched mine. Most of the time it did.
+
+When he was teaching how to get the total number of votes for each post, I paused the video, deleted the code and tried to write the SQL query myself. When it didn't work, I would rewatch that section and retry to write the query. 
+
+I came up with two more queries to write for this section: the query to get the total number of posts for each user and the query to get the total number votes a user had in the system.
+
+### I solved errors
+
+
+
+
+
 
 I had errors he did not have. I read the logs (error messages), researched them and solved. I reread my code to identify where the error was coming from. 
 
 
 I did not use an autocomplete extension in my code editor.
 
-When he was teaching how to get all posts and their respective number of votes, I paused the video, deleted the code and retried to write the SQL quries myself. I even wrote the query to get all users and their number of posts. And the query to get the total number votes a user had in the system.
+
 
 I forced myself to learn and understand the codebase.
+Sometimes I identified errors he would make.
+
+I knew I was understanding when he would write code and I would look at it and be like, that would fail and it did.
+
+I plan to add functionalities
 
 # Challenges or Bugs I Solved
 There was a validation error for TokenData. When the token was decoded, the id was an int instead of a string. I changed the type of the jwt payload to string.
@@ -30,11 +51,14 @@ My dockerignore file was not read when I created docker containers on my machine
 I ran into an issue trying to push the code to GitHub. I had to create a personal access token to connect to my GitHub. I was using the right password.
 models.Base.metadata.create_all(bind=engine) 	caused an error when I tried to run pytest with GitHub actions. I believe it was trying to connect to the database when no database was created for the main app. It was the test database that was created which I wanted. I did not want the production database to be created. I commented the line of code.
 
+the postresponse schema with capital P doesnot work.
+
 
 # What to improve
 
 - Use the latest syntax for SQLAlchemy
 - Use the latest version of bcrypt
+- Use Alembic to initialize tables
 
 
 # Technology
