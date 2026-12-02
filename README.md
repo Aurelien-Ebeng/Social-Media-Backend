@@ -32,8 +32,7 @@ Errors for which I couldn't find a solution, I came up with one like when I the 
 Sometimes I did not have an error but the code didn't work as intended (logic error) like when the docker image contained files and folder I had included in the dockerignore file. The dockerignore file tells Docker which files and folders should be excluded when producing an image.
 
 
-# Challenges or Bugs I Solved
-There was a validation error for TokenData. When the token was decoded, the id was an int instead of a string. I changed the type of the jwt payload to string.
+# Challenges I faced or Bugs I Solved
 
 I wanted my app to use a .env file. This file is a file where you save sensitive information like your database password. You are not supposed to upload it to GitHub. I had written the code for the config file that will load the .env file and initialize environment variables. The app kept throwing an error that missing variables. I had written the code exactly as instructed in the Pydantic documentation. I watched tutorials to check if I had a made mistake. I even use AI to check if I had written something wrong. All these options showed the code is well written. I was frustrated. I started suspecting that the .env file was not loaded by the app. I ended up searching to stack  overflow to see if someone else had the same problem. I found two solutions. One used dotenv  and the other used the operating system to load environment variables in the app. I started viewing AI as a tool that gives the most popular solution. There is a high chance it won’t be useful if you have a very specific problem.
 
