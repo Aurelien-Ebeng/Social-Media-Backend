@@ -2,7 +2,8 @@
 
 I followed [FreeCodeCamp's Python API Development Comprehensive Course](https://www.youtube.com/watch?v=0sOvCWFmrtA) presented by [Sanjeev Thiyagarajan](https://www.linkedin.com/in/sanjeev-thiyagarajan-690001163/) for this project.
 
-## Strategies to learn the technologies and understand the codebase
+
+## Strategies I used to learn the technologies and understand the codebase
 
 ### I coded with Sanjeev
 
@@ -14,28 +15,22 @@ For example, I would first write tests for votes, made sure they were successful
 
 When he was teaching how to get the total number of votes for each post, I paused the video, deleted the code and tried to write the SQL query myself. When it didn't work, I would rewatch that section and retry to write the query. 
 
-I came up with two more queries to write for this section: the query to get the total number of posts for each user and the query to get the total number votes a user had in the system.
+I came up with two more queries to write: the query to get the total number of posts for each user and the query to get the total number votes a user had in the system.
 
-### I solved errors
+### I solved errors or I debugged the code
 
+When an error occured, I would read it to identify what caused it. Some errors would tell you what to do to solve them like when you are missing a package to run your code.
 
+If I didn't understand the error or there was no proposed solution, I would reread the code to make sure there was no typing (syntax) error.
 
+If there was no syntax error, I will search the error message on the internet. I would usually find a couple reasons why the error was generated. 
 
+Sometimes I would find solutions. I would adapt those solutions to my code and run it like when the environment variables were not loaded in my code.
 
+Errors for which I couldn't find a solution, I came up with one like when I the get post api returned a list of tuples rather than a list dictionaries.
 
-I had errors he did not have. I read the logs (error messages), researched them and solved. I reread my code to identify where the error was coming from. 
+Sometimes I did not have an error but the code didn't work as intended (logic error) like when the docker image contained files and folder I had included in the dockerignore file. The dockerignore file tells Docker which files and folders should be excluded when producing an image.
 
-
-I did not use an autocomplete extension in my code editor.
-
-
-
-I forced myself to learn and understand the codebase.
-Sometimes I identified errors he would make.
-
-I knew I was understanding when he would write code and I would look at it and be like, that would fail and it did.
-
-I plan to add functionalities
 
 # Challenges or Bugs I Solved
 There was a validation error for TokenData. When the token was decoded, the id was an int instead of a string. I changed the type of the jwt payload to string.
@@ -59,6 +54,8 @@ the postresponse schema with capital P doesnot work.
 - Use the latest syntax for SQLAlchemy
 - Use the latest version of bcrypt
 - Use Alembic to initialize tables
+- Add an env.example file
+- A user should not be able to vote his own post
 
 
 # Technology
@@ -69,5 +66,7 @@ the postresponse schema with capital P doesnot work.
 - SQLAlchemy
 - Alembic
 - Pytest
+- Git
+- GitHub
 - Docker
 - GitHub Actions
