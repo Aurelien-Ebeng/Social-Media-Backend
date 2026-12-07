@@ -89,20 +89,20 @@ The code of the configuration file:
 <img width="830" height="608" alt="Screenshot From 2026-12-07 09-17-44" src="https://github.com/user-attachments/assets/7eb7c532-08ff-41e4-b6e3-4ef3472d5f10" />
 <br>
 
+I suspected that the environment variables were not loaded when the app started and wrote code to solve this.
+<img width="830" height="608" alt="Screenshot From 2026-12-07 09-24-23" src="https://github.com/user-attachments/assets/71703a60-a894-4f59-8fbd-6ab8d50e735f" />
+<br>
 
 
 I wanted my app to use a .env file. This file is a file where you save sensitive information like your database password. You are not supposed to upload it to GitHub. I had written the code for the config file that will load the .env file and initialize environment variables. The app kept throwing an error that missing variables. I had written the code exactly as instructed in the Pydantic documentation. I watched tutorials to check if I had a made mistake. I even use AI to check if I had written something wrong. All these options showed the code is well written. I was frustrated. I started suspecting that the .env file was not loaded by the app. I ended up searching to stack  overflow to see if someone else had the same problem. I found two solutions. One used dotenv  and the other used the operating system to load environment variables in the app. I started viewing AI as a tool that gives the most popular solution. There is a high chance it won’t be useful if you have a very specific problem.
 
 
 
-I had an error that the postgres user could not authenticate. I spent over an hour trying things to solve the error. This was because the connection string was not properly written. I had another error in my the docker-compose file where I wrote commmand instead of command.  Docker kept pointing to this line but i did not understand the error message. I spent time rebuilding docker containers. Typing errors and mispelling are scary.
-PostgreSQL docker images do not work with volumes from different versions. I had an error when I use a version 19 image on a version 18 volume.
-If you use a bind mount, your dockerignore file will not be read.
-My dockerignore file was not read when I created docker containers on my machine but it showed it was loaded when the image was created. This was because I was using a bind mount.
-I ran into an issue trying to push the code to GitHub. I had to create a personal access token to connect to my GitHub. I was using the right password.
+If you use a bind mount, your dockerignore file will not be read. My dockerignore file was not read when I created docker containers on my machine but it showed it was loaded when the image was created. This was because I was using a bind mount.
+
 models.Base.metadata.create_all(bind=engine) 	caused an error when I tried to run pytest with GitHub actions. I believe it was trying to connect to the database when no database was created for the main app. It was the test database that was created which I wanted. I did not want the production database to be created. I commented the line of code.
 
-the postresponse schema with capital P doesnot work.
+
 
 
 # What to improve
