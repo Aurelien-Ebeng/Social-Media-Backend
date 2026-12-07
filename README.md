@@ -30,10 +30,9 @@ Sometimes I would find solutions. I would adapt those solutions to my code and r
 Errors for which I couldn't find a solution, I came up with one like when I the get post api returned a list of tuples rather than a list dictionaries.
 
 Sometimes I did not have an error but the code didn't work as intended (logic error) like when the docker image contained files and folder I had included in the dockerignore file. The dockerignore file tells Docker which files and folders should be excluded when producing an image.
-
+<br><br><br>
 
 # Challenges I faced or Bugs I Solved
-<br><br>
 
 ## First Bug
 
