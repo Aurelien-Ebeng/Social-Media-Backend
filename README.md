@@ -80,32 +80,29 @@ The next screnshot is of the api result in Bruno.
 <br><br>
 
 ## Second Challenge
-I got this error when I was working on the codebase to make it use environment variables for the database connection and secret key.
-
-I wanted my app to use a .env file. This file is a file where you save sensitive information like your database password. You are not supposed to upload it to GitHub. I had written the code for the config file that will load the .env file and initialize environment variables. The app kept throwing an error that missing variables. I had written the code exactly as instructed in the Pydantic documentation. I watched tutorials to check if I had a made mistake. I even use AI to check if I had written something wrong. All these options showed the code is well written. I was frustrated. I started suspecting that the .env file was not loaded by the app. I ended up searching to stack  overflow to see if someone else had the same problem. I found two solutions. One used dotenv  and the other used the operating system to load environment variables in the app. I started viewing AI as a tool that gives the most popular solution. There is a high chance it won’t be useful if you have a very specific problem.
-
-
 I wanted the app to use environment variables to store sensitive information like the database password and jwt secret key. I wrote the code for the configuration file that will initialize the variables when the app is started. Pydantic kept throwing validation errors. It said the variables were missing. The screenshot of the error:
 
 <img width="1304" height="548" alt="Screenshot From 2026-12-07 08-58-04" src="https://github.com/user-attachments/assets/557d0ab6-7b7e-4369-9214-440c0bd6ee58" />
 <img width="1304" height="550" alt="Screenshot From 2026-12-07 08-58-25" src="https://github.com/user-attachments/assets/2ef766da-95e7-48ce-9b0b-9c57ca46ac3b" />
-<br>
+<br><br>
 
 The code of the configuration file:
 <img width="830" height="608" alt="Screenshot From 2026-12-07 09-17-44" src="https://github.com/user-attachments/assets/7eb7c532-08ff-41e4-b6e3-4ef3472d5f10" />
-<br>
+<br><br>
 
 I suspected that the environment variables were not loaded when the app started and wrote code to solve this. Pydantic stopped throwing the validation error.
+
 <img width="830" height="608" alt="Screenshot From 2026-12-07 09-24-23" src="https://github.com/user-attachments/assets/71703a60-a894-4f59-8fbd-6ab8d50e735f" />
-<br>
+<br><br>
 
 
 
 
 
-
+## Third Challenge
 If you use a bind mount, your dockerignore file will not be read. My dockerignore file was not read when I created docker containers on my machine but it showed it was loaded when the image was created. This was because I was using a bind mount.
 
+## Fourth Challenge
 models.Base.metadata.create_all(bind=engine) 	caused an error when I tried to run pytest with GitHub actions. I believe it was trying to connect to the database when no database was created for the main app. It was the test database that was created which I wanted. I did not want the production database to be created. I commented the line of code.
 
 
