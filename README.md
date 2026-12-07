@@ -1,9 +1,7 @@
 # Introduction
 
 I followed [FreeCodeCamp's Python API Development Comprehensive Course](https://www.youtube.com/watch?v=0sOvCWFmrtA) presented by [Sanjeev Thiyagarajan](https://www.linkedin.com/in/sanjeev-thiyagarajan-690001163/) for this project.
-
-
-
+<br><br><br><br>
 
 ## Strategies I used to learn the technologies and understand the codebase
 
