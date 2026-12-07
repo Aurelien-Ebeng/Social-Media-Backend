@@ -34,7 +34,7 @@ Sometimes I did not have an error but the code didn't work as intended (logic er
 
 # Challenges I faced or Bugs I Solved
 
-## First Bug
+## First Challenge
 
 When I was working on an api to get all post and their number of votes, I got the following error:
 
@@ -79,8 +79,15 @@ The next screnshot is of the api result in Bruno.
 <img width="1299" height="736" alt="Screenshot From 2026-12-07 08-23-41" src="https://github.com/user-attachments/assets/f4076903-1205-4427-99ca-6a6fc851c587" />
 <br><br>
 
+## Second Challenge
+I got this error when I was working on the codebase to make it use environment variables for the database connection and secret key.
+<img width="1304" height="548" alt="Screenshot From 2026-12-07 08-58-04" src="https://github.com/user-attachments/assets/557d0ab6-7b7e-4369-9214-440c0bd6ee58" />
+<img width="1304" height="550" alt="Screenshot From 2026-12-07 08-58-25" src="https://github.com/user-attachments/assets/2ef766da-95e7-48ce-9b0b-9c57ca46ac3b" />
+<br>
 
-
+The code of the configuration file:
+<img width="830" height="608" alt="Screenshot From 2026-12-07 09-17-44" src="https://github.com/user-attachments/assets/7eb7c532-08ff-41e4-b6e3-4ef3472d5f10" />
+<br>
 
 
 
