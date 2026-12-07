@@ -33,6 +33,9 @@ Sometimes I did not have an error but the code didn't work as intended (logic er
 
 
 # Challenges I faced or Bugs I Solved
+<br><br>
+
+## First Bug
 
 When I was working on an api to get all post and their number of votes, I got the following error:
 
