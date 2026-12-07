@@ -30,7 +30,11 @@ def get_posts(
         .all()
     )
     print("The data type of the database result is " + type(results).__name__)
-    
+
+
+    print("The data type of the first item in the result list is " + type(results[0]).__name__)
+
+
     return results
 
 

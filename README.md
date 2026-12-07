@@ -39,7 +39,7 @@ When I was working on an api to get all post and their number of votes, I got th
 <img width="1366" height="768" alt="Get all post api error" src="https://github.com/user-attachments/assets/52c1290c-57b6-45f4-a9eb-74ba7707dddd" />
 <br>
 
-The above result occurs when FastAPI cannot convert an object to JSON.
+The above error occurs when FastAPI cannot convert an object to JSON.
 
 The next screenshot has the code that caused the error.
 
@@ -54,6 +54,7 @@ I then checked the type of the object returned from the database. It was a list.
 <img width="1078" height="101" alt="Screenshot From 2026-12-07 07-53-50" src="https://github.com/user-attachments/assets/f2d7ff1c-3203-4bbc-9b65-0acaf41c0f2b" />
 <br>
 
+Next, I checked the type of the first item in the result list.
 
 
 
