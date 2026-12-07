@@ -56,6 +56,10 @@ I then checked the type of the object returned from the database. It was a list.
 
 Next, I checked the type of the first item in the result list.
 
+<img width="980" height="91" alt="Screenshot From 2026-12-07 08-06-10" src="https://github.com/user-attachments/assets/acbd4613-d9f3-49be-a17a-ee2b3dab8ec2" />
+
+<img width="1058" height="97" alt="Screenshot From 2026-12-07 08-06-53" src="https://github.com/user-attachments/assets/59b07425-6380-4cdb-9749-3806d3081526" />
+
 
 
 
