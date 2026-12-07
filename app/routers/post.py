@@ -29,13 +29,14 @@ def get_posts(
         .offset(skip)
         .all()
     )
-    print("The data type of the database result is " + type(results).__name__)
 
+    # Each row in results looks something like a tuple
 
-    print("The data type of the first item in the result list is " + type(results[0]).__name__)
+    # converting the tuple to a dictionary. each entry will follow PostOut schema
+    # The format of the code is that of a list comprehension
+    dict_list = [{"post": row[0], "votes": row[1]} for row in results]
 
-
-    return results
+    return dict_list
 
 
 @router.post(
