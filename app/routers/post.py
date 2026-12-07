@@ -29,6 +29,7 @@ def get_posts(
         .offset(skip)
         .all()
     )
+    print("The data type of the database result is " + type(results).__name__)
     
     return results
 

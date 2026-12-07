@@ -41,8 +41,10 @@ When I was working on an api to get all post and their number of votes, I got th
 The above result occurs when FastAPI cannot convert an object to JSON.
 
 The next screenshot has the code that caused the error.
+
 <img width="851" height="498" alt="Screenshot From 2026-12-07 07-42-38" src="https://github.com/user-attachments/assets/0118759b-5eaa-4055-922b-217e8200f9e3" />
 
+I then checked the type of the object returned from the database. It was a list.
 
 
 
