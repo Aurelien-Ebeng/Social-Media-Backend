@@ -3,6 +3,8 @@
 I followed [FreeCodeCamp's Python API Development Comprehensive Course](https://www.youtube.com/watch?v=0sOvCWFmrtA) presented by [Sanjeev Thiyagarajan](https://www.linkedin.com/in/sanjeev-thiyagarajan-690001163/) for this project.
 
 
+
+
 ## Strategies I used to learn the technologies and understand the codebase
 
 ### I coded with Sanjeev
@@ -68,10 +70,12 @@ Next, I checked the type of the first item in the result list. It was a Row. Row
 <br><br>
 
 Lastly, I converted the list of rows to a list of dictionnaries.
+
 <img width="830" height="71" alt="Screenshot From 2026-12-07 08-22-15" src="https://github.com/user-attachments/assets/c3df2434-4c28-4fda-9745-7f3d9bf4f977" />
 <br><br>
 
 The next screnshot is of the api result in Bruno.
+
 <img width="1299" height="736" alt="Screenshot From 2026-12-07 08-23-41" src="https://github.com/user-attachments/assets/f4076903-1205-4427-99ca-6a6fc851c587" />
 <br><br>
 
