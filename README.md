@@ -46,7 +46,7 @@ The above error occurs when FastAPI cannot convert an object to JSON.
 The next screenshot has the code that caused the error.
 
 <img width="851" height="498" alt="Screenshot From 2026-12-07 07-42-38" src="https://github.com/user-attachments/assets/0118759b-5eaa-4055-922b-217e8200f9e3" />
-<br>
+<br><br>
 
 
 
@@ -54,10 +54,9 @@ The next screenshot has the code that caused the error.
 I then checked the type of the object returned from the database. It was a list.
 
 <img width="799" height="45" alt="Screenshot From 2026-12-07 07-52-13" src="https://github.com/user-attachments/assets/997ca57e-6882-45b5-85ca-b1ab3762e347" />
-<br>
 
 <img width="1078" height="101" alt="Screenshot From 2026-12-07 07-53-50" src="https://github.com/user-attachments/assets/f2d7ff1c-3203-4bbc-9b65-0acaf41c0f2b" />
-<br>
+<br><br>
 
 
 
@@ -66,7 +65,7 @@ Next, I checked the type of the first item in the result list.
 <img width="980" height="91" alt="Screenshot From 2026-12-07 08-06-10" src="https://github.com/user-attachments/assets/acbd4613-d9f3-49be-a17a-ee2b3dab8ec2" />
 
 <img width="1058" height="97" alt="Screenshot From 2026-12-07 08-06-53" src="https://github.com/user-attachments/assets/59b07425-6380-4cdb-9749-3806d3081526" />
-
+<br><br>
 
 
 
