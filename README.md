@@ -102,9 +102,11 @@ I suspected that the environment variables were not loaded when the app started 
 I got an SQL connection error when I used GitHub actions. The application uses two databases: one for production and another one for testing. From the error message, the application was trying to connect to the production database. I have written instruction in the build-deploy workflow to only create a testing database. I commented out the line of code responsible for creating tables for the production database. The app stopped throwing an error.
 
 <img width="1286" height="590" alt="Screenshot From 2026-12-08 06-54-29" src="https://github.com/user-attachments/assets/0cf3f385-b03d-4322-86fe-3f78bedb6991" />
-
+<br>
 <img width="679" height="574" alt="Screenshot From 2026-12-08 07-16-08" src="https://github.com/user-attachments/assets/5fe28b3a-4722-45dd-9147-ed53cf332767" />
-
+<br>
+<img width="1296" height="601" alt="Screenshot From 2026-12-08 07-25-22" src="https://github.com/user-attachments/assets/7c36fd5c-8767-46af-9cb4-6277db4f5544" />
+<br><br>
 
 
 ## Fourth Challenge
