@@ -11,7 +11,6 @@ router = APIRouter(prefix="/posts", tags=["Posts"])
 
 
 @router.get("/", response_model=List[schemas.PostOut])
-# @router.get("/")
 def get_posts(
     db: Session = Depends(get_db),
     current_user: int = Depends(oauth2.get_current_user),
@@ -29,6 +28,7 @@ def get_posts(
         .offset(skip)
         .all()
     )
+
     # Each row in results looks something like a tuple
 
     # converting the tuple to a dictionary. each entry will follow PostOut schema
