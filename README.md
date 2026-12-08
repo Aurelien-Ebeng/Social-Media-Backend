@@ -97,13 +97,14 @@ I suspected that the environment variables were not loaded when the app started 
 
 
 
-
-
 ## Third Challenge
-If you use a bind mount, your dockerignore file will not be read. My dockerignore file was not read when I created docker containers on my machine but it showed it was loaded when the image was created. This was because I was using a bind mount.
+models.Base.metadata.create_all(bind=engine) 	caused an error when I tried to run pytest with GitHub actions. I believe it was trying to connect to the database when no database was created for the main app. It was the test database that was created which I wanted. I did not want the production database to be created. I commented the line of code.
+
 
 ## Fourth Challenge
-models.Base.metadata.create_all(bind=engine) 	caused an error when I tried to run pytest with GitHub actions. I believe it was trying to connect to the database when no database was created for the main app. It was the test database that was created which I wanted. I did not want the production database to be created. I commented the line of code.
+My docker image contained files and folder I added in my dockerignore file. The dockerignore file contains all files and folder that are supposed to be excluded from the image. This was because I was using a bind mount.
+
+
 
 
 
