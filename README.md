@@ -98,7 +98,11 @@ I suspected that the environment variables were not loaded when the app started 
 
 
 ## Third Challenge
-models.Base.metadata.create_all(bind=engine) 	caused an error when I tried to run pytest with GitHub actions. I believe it was trying to connect to the database when no database was created for the main app. It was the test database that was created which I wanted. I did not want the production database to be created. I commented the line of code.
+
+I got an SQL connection error when I used GitHub actions. The application uses two databases: one for production and another one for testing. From the error message, the application was trying to connect to the production database. I have written instruction in the build-deploy workflow to only create a testing database. I commented out the line of code responsible for creating tables for the production database. The app stopped throwing an error.
+
+<img width="1286" height="590" alt="Screenshot From 2026-12-08 06-54-29" src="https://github.com/user-attachments/assets/0cf3f385-b03d-4322-86fe-3f78bedb6991" />
+
 
 
 ## Fourth Challenge
